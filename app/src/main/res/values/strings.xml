@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">swiper</string>
+    <string name="accessibility_service_desc">自动手势滑动</string>
+</resources>
